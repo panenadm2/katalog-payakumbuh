@@ -1,3 +1,4 @@
+
 {
   "termurah": [
     {
@@ -5,109 +6,109 @@
       "harga": "600/PCS",
       "gambar": "images/hero/termurah-1.webp",
       "kategori": "Perlengkapan Kantor & Meja",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "catatan": ""
     },
     {
       "nama": "PENGHAPUS MONTANA MWP-40",
       "harga": "600/PCS",
       "gambar": "images/hero/termurah-2.webp",
       "kategori": "Perlengkapan Kantor & Meja",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "catatan": ""
     },
     {
       "nama": "PLASTIK ID CARD 7X10",
       "harga": "600/PCS",
       "gambar": "images/hero/termurah-3.webp",
       "kategori": "Perlengkapan Kantor & Meja",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "catatan": ""
     },
     {
       "nama": "RAUTAN PARKO PK-2301 KURA2/KERETA/ANGSA",
       "harga": "600/PCS",
       "gambar": "images/hero/termurah-4.webp",
       "kategori": "Perlengkapan Kantor & Meja",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "catatan": ""
     },
     {
       "nama": "PISAU LIPAT PLASTIK RENTENGAN",
       "harga": "600/PCS",
       "gambar": "images/hero/termurah-5.webp",
       "kategori": "Rumah Tangga & Aksesoris",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "catatan": ""
     }
   ],
   "terlaris": [
     {
-      "nama": "PENA GEL 9122/9123 GANTUNGAN BULAT/PETAK KARTUN",
-      "harga": "3.600/PCS",
-      "gambar": "images/hero/terlaris-1.webp",
-      "kategori": "Alat Tulis & Tinta",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "nama": "ACRYLIC MONTANA 35ML TAC-35 BL",
+      "harga": "6.500/PCS",
+      "gambar": "",
+      "kategori": "Perlengkapan Kantor & Meja",
+      "catatan": ""
     },
     {
-      "nama": "KOTAK AZUMI TECHNOPLAST KCS046",
-      "harga": "45.000/PCS",
-      "gambar": "images/hero/terlaris-2.webp",
+      "nama": "LEM GLUE JOYKO GL-W04",
+      "harga": "3.500/PCS",
+      "gambar": "",
+      "kategori": "Perlengkapan Kantor & Meja",
+      "catatan": ""
+    },
+    {
+      "nama": "KANVAS 20x30",
+      "harga": "12.500/PCS",
+      "gambar": "",
+      "kategori": "Alat Gambar, Seni & Prakarya",
+      "catatan": ""
+    },
+    {
+      "nama": "DOUBLE FOLIO KIKY 10",
+      "harga": "2.600/PCS (Grosir)",
+      "gambar": "",
       "kategori": "Rumah Tangga & Aksesoris",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "catatan": ""
     },
     {
-      "nama": "ISI BINDER JOYKO A5-100DT-50 TITIK",
-      "harga": "6.000/PCS",
-      "gambar": "images/hero/terlaris-3.webp",
-      "kategori": "Buku, Kertas & Map",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
-    },
-    {
-      "nama": "PAKET MENULIS 3 FC 119061B",
-      "harga": "20.000/PCS",
-      "gambar": "images/hero/terlaris-4.webp",
-      "kategori": "Rumah Tangga & Aksesoris",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
-    },
-    {
-      "nama": "PORT HUB USB4 ROBOT H130",
-      "harga": "63.000/PCS",
-      "gambar": "images/hero/terlaris-5.webp",
-      "kategori": "Aksesoris Elektronik & Baterai",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "nama": "ACRYLIC MARKER JOYKO ACMK-75BR-24",
+      "harga": "33.500/SET",
+      "gambar": "",
+      "kategori": "Perlengkapan Kantor & Meja",
+      "catatan": ""
     }
   ],
   "terbaru": [
     {
-      "nama": "PENA DONG-A MYGELL EMERALDGREN*",
-      "harga": "6.000/PCS",
-      "gambar": "images/hero/terbaru-1.webp",
-      "kategori": "Alat Tulis & Tinta",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "nama": "CORRECTION TAPE JOYKO CT-608",
+      "harga": "9.000/PCS",
+      "gambar": "",
+      "kategori": "Perlengkapan Kantor & Meja",
+      "catatan": ""
     },
     {
-      "nama": "PENA GEL JOYKO GP-476-72",
-      "harga": "5.500/PCS",
-      "gambar": "images/hero/terbaru-2.webp",
-      "kategori": "Alat Tulis & Tinta",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "nama": "CORRECTION TAPE M&G HQCT2460 COLOURFUL",
+      "harga": "14.000/PCS",
+      "gambar": "",
+      "kategori": "Perlengkapan Kantor & Meja",
+      "catatan": ""
     },
     {
-      "nama": "GANTUNGAN DOMPET TKO-040",
-      "harga": "34.000/PCS",
-      "gambar": "images/hero/terbaru-3.webp",
-      "kategori": "Tas, Botol & Perlengkapan Sekolah",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "nama": "RAUTAN DELI H577",
+      "harga": "19.000/PCS",
+      "gambar": "",
+      "kategori": "Perlengkapan Kantor & Meja",
+      "catatan": ""
     },
     {
-      "nama": "PLASTIK ULTAH SQUEEZY 22X45CM MOTIF LOVE",
-      "harga": "6.500/PCS",
-      "gambar": "images/hero/terbaru-4.webp",
+      "nama": "AKSESORIS SET DELI 78553",
+      "harga": "26.000/SET",
+      "gambar": "",
       "kategori": "Rumah Tangga & Aksesoris",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "catatan": ""
     },
     {
-      "nama": "CABLE CC 30CM CCCA-30",
-      "harga": "45.500/PCS",
-      "gambar": "images/hero/terbaru-5.webp",
-      "kategori": "Aksesoris Elektronik & Baterai",
-      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+      "nama": "PENSIL WARNA JOYKO CP-0135-12",
+      "harga": "9.000/SET",
+      "gambar": "",
+      "kategori": "Alat Tulis & Tinta",
+      "catatan": ""
     }
   ]
 }
