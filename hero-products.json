@@ -1,0 +1,113 @@
+{
+  "termurah": [
+    {
+      "nama": "PENGHAPUS MONTANA MBP-40",
+      "harga": "600/PCS",
+      "gambar": "images/hero/termurah-1.webp",
+      "kategori": "Perlengkapan Kantor & Meja",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "PENGHAPUS MONTANA MWP-40",
+      "harga": "600/PCS",
+      "gambar": "images/hero/termurah-2.webp",
+      "kategori": "Perlengkapan Kantor & Meja",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "PLASTIK ID CARD 7X10",
+      "harga": "600/PCS",
+      "gambar": "images/hero/termurah-3.webp",
+      "kategori": "Perlengkapan Kantor & Meja",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "RAUTAN PARKO PK-2301 KURA2/KERETA/ANGSA",
+      "harga": "600/PCS",
+      "gambar": "images/hero/termurah-4.webp",
+      "kategori": "Perlengkapan Kantor & Meja",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "PISAU LIPAT PLASTIK RENTENGAN",
+      "harga": "600/PCS",
+      "gambar": "images/hero/termurah-5.webp",
+      "kategori": "Rumah Tangga & Aksesoris",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    }
+  ],
+  "terlaris": [
+    {
+      "nama": "PENA GEL 9122/9123 GANTUNGAN BULAT/PETAK KARTUN",
+      "harga": "3.600/PCS",
+      "gambar": "images/hero/terlaris-1.webp",
+      "kategori": "Alat Tulis & Tinta",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "KOTAK AZUMI TECHNOPLAST KCS046",
+      "harga": "45.000/PCS",
+      "gambar": "images/hero/terlaris-2.webp",
+      "kategori": "Rumah Tangga & Aksesoris",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "ISI BINDER JOYKO A5-100DT-50 TITIK",
+      "harga": "6.000/PCS",
+      "gambar": "images/hero/terlaris-3.webp",
+      "kategori": "Buku, Kertas & Map",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "PAKET MENULIS 3 FC 119061B",
+      "harga": "20.000/PCS",
+      "gambar": "images/hero/terlaris-4.webp",
+      "kategori": "Rumah Tangga & Aksesoris",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "PORT HUB USB4 ROBOT H130",
+      "harga": "63.000/PCS",
+      "gambar": "images/hero/terlaris-5.webp",
+      "kategori": "Aksesoris Elektronik & Baterai",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    }
+  ],
+  "terbaru": [
+    {
+      "nama": "PENA DONG-A MYGELL EMERALDGREN*",
+      "harga": "6.000/PCS",
+      "gambar": "images/hero/terbaru-1.webp",
+      "kategori": "Alat Tulis & Tinta",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "PENA GEL JOYKO GP-476-72",
+      "harga": "5.500/PCS",
+      "gambar": "images/hero/terbaru-2.webp",
+      "kategori": "Alat Tulis & Tinta",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "GANTUNGAN DOMPET TKO-040",
+      "harga": "34.000/PCS",
+      "gambar": "images/hero/terbaru-3.webp",
+      "kategori": "Tas, Botol & Perlengkapan Sekolah",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "PLASTIK ULTAH SQUEEZY 22X45CM MOTIF LOVE",
+      "harga": "6.500/PCS",
+      "gambar": "images/hero/terbaru-4.webp",
+      "kategori": "Rumah Tangga & Aksesoris",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    },
+    {
+      "nama": "CABLE CC 30CM CCCA-30",
+      "harga": "45.500/PCS",
+      "gambar": "images/hero/terbaru-5.webp",
+      "kategori": "Aksesoris Elektronik & Baterai",
+      "catatan": "Contoh awal — silakan ganti sesuai pilihan toko"
+    }
+  ]
+}
